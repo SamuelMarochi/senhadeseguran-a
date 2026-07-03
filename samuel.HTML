@@ -1,0 +1,44 @@
+<div class="container">
+    <h2>Gerador de Senhas</h2>
+
+    <div class="result-container">
+        <span id="password-display">Sua Senha Aqui</span>
+        <button class="btn-copy" id="copy-btn">Copiar</button>
+    </div>
+
+    <div class="length-container">
+        <label>Tamanho: <span id="length-val">12</span> caracteres</label>
+        <div class="length-control">
+            <button class="btn-step" id="btn-decrease">-</button>
+            <input type="range" id="length-slider" min="6" max="30" value="12">
+            <button class="btn-step" id="btn-increase">+</button>
+        </div>
+    </div>
+
+    <div class="options-container">
+        <label class="option">
+            <input type="checkbox" id="uppercase" checked> Maiúsculas (A-Z)
+        </label>
+        <label class="option">
+            <input type="checkbox" id="lowercase" checked> Minúsculas (a-z)
+        </label>
+        <label class="option">
+            <input type="checkbox" id="numbers" checked> Números (0-9)
+        </label>
+        <label class="option">
+            <input type="checkbox" id="symbols" checked> Símbolos (!@#$%)
+        </label>
+    </div>
+
+    <div class="strength-container">
+        <div class="strength-label">
+            <span>Força da Senha:</span>
+            <span id="strength-text">Média</span>
+        </div>
+        <div class="strength-bar-wrapper">
+            <div class="strength-bar" id="strength-bar"></div>
+        </div>
+    </div>
+
+    <button class="btn-generate" id="generate-btn">Gerar Senha</button>
+</div>
